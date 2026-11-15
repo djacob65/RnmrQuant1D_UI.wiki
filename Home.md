@@ -2,6 +2,10 @@
 
 **Application dedicated to 1D proton NMR quantification, including peak fitting and based on external calibration using standard spectra**
 
+## Upload step
+
+<br>
+
 <img width="800" alt="slide 1" src="https://github.com/user-attachments/assets/ea9a5d06-e088-4e07-ae2a-1752ad4537dc" />
 
 **1** - The workflow requires two input files: a _ZIP_ file containing raw NMR spectra (i.e. [FIDs](https://en.wikipedia.org/wiki/Free_induction_decay)), and a file describing the contents of the ZIP archive and specifying which samples should be included. The application currently supports NMR spectra acquired using instruments from [Bruker](https://en.wikipedia.org/wiki/Bruker), [Varian/Agilent](https://en.wikipedia.org/wiki/Varian,_Inc.) and [JEOL](https://en.wikipedia.org/wiki/JEOL).
@@ -57,6 +61,10 @@ For _Pulse_ sequences, one or more sequences may be provided for a given sample.
 
 <br>
 
+## Calibration step
+
+<br>
+
 <img width="800" alt="slide 7" src="https://github.com/user-attachments/assets/e7536b75-ffd8-4737-b830-1fb2959219c6" />
 
 **7** - The next step is calibration, which is required to perform quantification. This functionality is available in the _`Calibration`_ tab.
@@ -88,6 +96,10 @@ When the reference peak at 0 ppm is present, its full width at half maximum must
 **10** - The fitting curve for the estimated standard quantities in the _QC_ spectra is displayed, along with the R2 value, which indicates the quality of the fit. Ideally, the slope should be close to _1_ and the intercept close to _0_.
 
 To improve the fit — and therefore the calibration and the _PULCON_ factor value — you can try selecting the _Peak fitting_ checkbox to see whether it produces better results. You can also try selecting _first order phasing_ if this improves the phasing of the spectra and consequently the quality of the fit.
+
+<br>
+
+## Quantification step
 
 <br>
 
@@ -127,6 +139,10 @@ Please note that the settings cannot be changed while processing is in progress 
 
 <br>
 
+## Spectra viewer
+
+<br>
+
 <img width="800" alt="slide 15" src="https://github.com/user-attachments/assets/2315d7da-b20a-4494-97d3-25453175389b" />
 
 **15** - Likewise, once processing has finished or has been stopped, the _`Spectra viewer`_ tab allows you to view spectra annotated with the targeted compounds, region by region.
@@ -144,6 +160,10 @@ Expanding the _Settings_ section provides access to a range of display options.
 <img width="700" alt="slide 17" src="https://github.com/user-attachments/assets/01a97fb9-cc38-4c19-ab8f-0f79af05521f" />
 
 **17** - From the peak table, you can determine the central value and the distance in Hz between two peaks simply by selecting them in the table.
+
+<br>
+
+## Export RData file
 
 <br>
 
