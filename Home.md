@@ -173,4 +173,6 @@ Expanding the _Settings_ section provides access to a range of display options.
 
 The _RData_ file also contains the _R_ code from the _RnmrQuant1D_ package. This means that you can regenerate all the plots from the _R_ console without having to install the R packages on your computer. An example script is provided as a starting point for your own work.
 
+See the [Output data structure](https://github.com/djacob65/RnmrQuant1D/wiki/5%E2%80%90Output-data-structure) page for more information on the structure of the _`rq1d`_ object.
+
 <br>
