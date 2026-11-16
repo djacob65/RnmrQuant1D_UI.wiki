@@ -127,7 +127,7 @@ You can download the profile to your computer, modify it, and then import it as 
 
 Processing can be accelerated by assigning more _CPUs_ (_Ctrl Q_). However, processing time does not decrease in direct proportion to the number of _CPUs_ assigned.
 
-You can stop the current process using the _Stop_ button. This allows you to view the results for the samples that have already been processed, but it does not allow you to resume the process. If you want all samples to be processed, you must run the entire process again.
+You can interrupt the ongoing process using the "Stop" button. This allows you to view the results for samples that have already been processed. If you wish to resume the process, simply click the "Reset" button, then uncheck the "Reset" box that appears below the "Launch Quantification" button. Only the samples that have not yet been processed will be handled. Otherwise, all samples—regardless of whether they have already been processed or not—will be processed in their entirety.
 
 Please note that the settings cannot be changed while processing is in progress or after it has finished. To change them, you must click _Reset_, which will cause the existing results to be lost.
 
