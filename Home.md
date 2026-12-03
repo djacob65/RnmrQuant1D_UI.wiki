@@ -33,7 +33,7 @@ To make this file easier to create, a template can be generated automatically ba
 
 **4** - The default configuration can be accessed using _Ctrl Q_ or _Ctrl M_. It contains the default dilution factor and the values to be entered in the _TYPE_ column according to the type of spectrum: _`Sample`_ for samples, _`QC`_ for quality control spectra, and _`QS`_ for quantification standard or reference spectra.
 
-These values should be adjusted before exporting the template file. Once the template has been exported, any changes to the _TYPE_ column must follow this naming convention. In the _F_dilution_ column, the actual values determined during pH adjustment (i.e. BTpH) can be entered for each sample. Use 0 for QC and QS spectra, or leave the default value unchanged.
+These values should be adjusted before exporting the template file. Once the template has been exported, any changes to the _TYPE_ column must follow this naming convention. In the _F_dilution_ column, the actual values determined during pH adjustment (i.e. [Titration](https://en.wikipedia.org/wiki/Titration)) can be entered for each sample. Use 0 for QC and QS spectra, or leave the default value unchanged.
 
 <br>
 
